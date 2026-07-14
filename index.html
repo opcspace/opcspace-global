@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OPCspace - 面向 AI 一人公司的创业决策与实践社区</title>
-    <meta name="description" content="OPCspace 连接城市与政策决策、开源工作流和全国 OPC 实践社区。">
+    <title>OPCspace | Global OPC Founder Community</title>
+    <meta name="description" content="OPCspace is a global practice community for AI-native one-person companies, with open workflows, founder education, and practical resources.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -48,11 +48,9 @@
     </style>
     <script>
         (function() {
-            var lang = navigator.language || navigator.userLanguage || '';
+            // The custom domain is the overseas entry point, so English is the
+            // default. Chinese visitors can still choose the Chinese landing page.
             var target = '/en/';
-            if (lang.toLowerCase().startsWith('zh')) {
-                target = '/zh/';
-            }
             // Small delay so the loading screen is visible
             setTimeout(function() {
                 window.location.replace(target);
